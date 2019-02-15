@@ -1,0 +1,5 @@
+Forum:
+https://forum.intra.42.fr/topics/19254/messages?page=1#93530
+
+good project:
+https://github.com/VBrazhnik/FdF
