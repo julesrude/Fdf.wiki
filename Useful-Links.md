@@ -6,3 +6,4 @@ https://github.com/VBrazhnik/FdF
 
 
 https://medium.com/gravitdesigner/designers-guide-to-isometric-projection-6bfd66934fc7
+https://www.youtube.com/watch?v=rTN4nawkrZs
