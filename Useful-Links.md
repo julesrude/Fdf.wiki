@@ -11,3 +11,5 @@ https://www.youtube.com/watch?v=rTN4nawkrZs
 https://ru.wikipedia.org/wiki/Изометрическая_проекция
 
 https://habr.com/ru/post/248153/
+
+https://www.math.utah.edu/~treiberg/Perspect/Perspect.htm
